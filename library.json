@@ -3761,7 +3761,7 @@
      "name": "App icon: TBP (To Be Played)",
      "file": "icons/app-launcher/tbp.webp",
      "tool": "ChatGPT (Free)",
-     "prompt": "White game controller with a gold play button and a gold notification bell on its bottom-right, matching the Binge Ready icon; gold-and-white flat icon on a black rounded tile with a gold rim, no text",
+     "prompt": "White game controller with a gold play button and a gold notification bell on its bottom-right, gold TBP lettering underneath; gold-and-white flat icon on a black rounded tile with a gold rim (first version without lettering kept in originals)",
      "made": "2026-11-30",
      "use": "App Launcher card icon and TBP app icon (256px, see-through corners)"
     }
@@ -5189,6 +5189,7 @@
   "originals/boom-arena-bombs-chatgpt.webp",
   "originals/boom-arena-explosion-chatgpt.webp",
   "originals/boom-arena-ice-tiles-chatgpt.webp",
-  "originals/tbp-icon-chatgpt.webp"
+  "originals/tbp-icon-chatgpt.webp",
+  "originals/tbp-icon-lettered-chatgpt.webp"
  ]
 }
