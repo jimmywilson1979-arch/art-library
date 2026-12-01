@@ -2689,6 +2689,14 @@
    "folder": "robot",
    "items": [
     {
+     "name": "★ CHOSEN FINAL DESIGN — black & teal, magnetic mount (ChatGPT)",
+     "file": "robot/final-black-magnetic.webp"
+    },
+    {
+     "name": "★ Chosen design — black & teal, hero shot (ChatGPT)",
+     "file": "robot/hero-black.webp"
+    },
+    {
      "name": "Robot on the office desk (concept)",
      "file": "robot/desk-concept.webp"
     },
@@ -2745,22 +2753,15 @@
      "file": "robot/base-triangle-gunmetal.webp"
     },
     {
-     "name": "Final look — black & teal, magnetic mount, no clamps (ChatGPT)",
-     "file": "robot/final-black-magnetic.webp"
-    },
-    {
      "name": "Final look — gunmetal & teal, magnetic mount, no clamps (ChatGPT)",
      "file": "robot/final-gunmetal-magnetic.webp"
     },
     {
      "name": "Hero shot — gunmetal & teal in workshop setting (ChatGPT)",
      "file": "robot/hero-gunmetal.webp"
-    },
-    {
-     "name": "Hero shot — black & teal in workshop setting (ChatGPT)",
-     "file": "robot/hero-black.webp"
     }
-   ]
+   ],
+   "chosen": "robot/final-black-magnetic.webp"
   },
   {
    "title": "Pip (platformer hero)",
