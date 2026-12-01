@@ -2751,6 +2751,14 @@
     {
      "name": "Final look — gunmetal & teal, magnetic mount, no clamps (ChatGPT)",
      "file": "robot/final-gunmetal-magnetic.webp"
+    },
+    {
+     "name": "Hero shot — gunmetal & teal in workshop setting (ChatGPT)",
+     "file": "robot/hero-gunmetal.webp"
+    },
+    {
+     "name": "Hero shot — black & teal in workshop setting (ChatGPT)",
+     "file": "robot/hero-black.webp"
     }
    ]
   },
@@ -5245,6 +5253,8 @@
   "originals/robot-base-triangle-black.png",
   "originals/robot-base-triangle-gunmetal.png",
   "originals/robot-final-black-magnetic.png",
-  "originals/robot-final-gunmetal-magnetic.png"
+  "originals/robot-final-gunmetal-magnetic.png",
+  "originals/robot-hero-gunmetal.png",
+  "originals/robot-hero-black.png"
  ]
 }
