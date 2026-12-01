@@ -2707,6 +2707,26 @@
     {
      "name": "Robot exploded view of parts (concept)",
      "file": "robot/exploded-view.webp"
+    },
+    {
+     "name": "Finished look — retro tin-toy (ChatGPT)",
+     "file": "robot/retro-tin-toy.webp"
+    },
+    {
+     "name": "Finished look — sleek white minimalist desk base (ChatGPT)",
+     "file": "robot/minimalist-white.webp"
+    },
+    {
+     "name": "Finished look — white & teal on wheels (ChatGPT)",
+     "file": "robot/teal-wheeled.webp"
+    },
+    {
+     "name": "Finished look — white & teal on wheels, variant (ChatGPT)",
+     "file": "robot/teal-wheeled-alt.webp"
+    },
+    {
+     "name": "Labelled build spec sheet (ChatGPT)",
+     "file": "robot/spec-sheet.webp"
     }
    ]
   },
@@ -5190,6 +5210,11 @@
   "originals/boom-arena-explosion-chatgpt.webp",
   "originals/boom-arena-ice-tiles-chatgpt.webp",
   "originals/tbp-icon-chatgpt.webp",
-  "originals/tbp-icon-lettered-chatgpt.webp"
+  "originals/tbp-icon-lettered-chatgpt.webp",
+  "originals/robot-retro-tin-toy.png",
+  "originals/robot-minimalist-white.png",
+  "originals/robot-teal-wheeled.png",
+  "originals/robot-teal-wheeled-alt.png",
+  "originals/robot-spec-sheet.png"
  ]
 }
