@@ -2727,6 +2727,14 @@
     {
      "name": "Labelled build spec sheet (ChatGPT)",
      "file": "robot/spec-sheet.webp"
+    },
+    {
+     "name": "Chosen base shape — rounded triangle (ChatGPT)",
+     "file": "robot/base-triangle.webp"
+    },
+    {
+     "name": "Base shape option — rounded rectangle (ChatGPT)",
+     "file": "robot/base-rounded-rect.webp"
     }
    ]
   },
@@ -5215,6 +5223,8 @@
   "originals/robot-minimalist-white.png",
   "originals/robot-teal-wheeled.png",
   "originals/robot-teal-wheeled-alt.png",
-  "originals/robot-spec-sheet.png"
+  "originals/robot-spec-sheet.png",
+  "originals/robot-base-triangle.png",
+  "originals/robot-base-rounded-rect.png"
  ]
 }
