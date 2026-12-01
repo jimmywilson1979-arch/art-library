@@ -2743,6 +2743,14 @@
     {
      "name": "Triangle base — gunmetal grey & teal colourway (ChatGPT)",
      "file": "robot/base-triangle-gunmetal.webp"
+    },
+    {
+     "name": "Final look — black & teal, magnetic mount, no clamps (ChatGPT)",
+     "file": "robot/final-black-magnetic.webp"
+    },
+    {
+     "name": "Final look — gunmetal & teal, magnetic mount, no clamps (ChatGPT)",
+     "file": "robot/final-gunmetal-magnetic.webp"
     }
    ]
   },
@@ -5235,6 +5243,8 @@
   "originals/robot-base-triangle.png",
   "originals/robot-base-rounded-rect.png",
   "originals/robot-base-triangle-black.png",
-  "originals/robot-base-triangle-gunmetal.png"
+  "originals/robot-base-triangle-gunmetal.png",
+  "originals/robot-final-black-magnetic.png",
+  "originals/robot-final-gunmetal-magnetic.png"
  ]
 }
