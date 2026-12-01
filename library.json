@@ -2735,6 +2735,14 @@
     {
      "name": "Base shape option — rounded rectangle (ChatGPT)",
      "file": "robot/base-rounded-rect.webp"
+    },
+    {
+     "name": "Triangle base — black & teal colourway (ChatGPT)",
+     "file": "robot/base-triangle-black.webp"
+    },
+    {
+     "name": "Triangle base — gunmetal grey & teal colourway (ChatGPT)",
+     "file": "robot/base-triangle-gunmetal.webp"
     }
    ]
   },
@@ -5225,6 +5233,8 @@
   "originals/robot-teal-wheeled-alt.png",
   "originals/robot-spec-sheet.png",
   "originals/robot-base-triangle.png",
-  "originals/robot-base-rounded-rect.png"
+  "originals/robot-base-rounded-rect.png",
+  "originals/robot-base-triangle-black.png",
+  "originals/robot-base-triangle-gunmetal.png"
  ]
 }
