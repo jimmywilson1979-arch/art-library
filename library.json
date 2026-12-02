@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – drinks, food, times, money, getting around, restaurant & shops (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – drinks, food, times, money, travel, restaurant, shops & hotel (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5671,6 +5671,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La llave – room key on a wooden fob (see-through)",
+     "file": "spanish/pictures/llave.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La cama – made double bed (see-through)",
+     "file": "spanish/pictures/cama.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La ducha – shower head (see-through)",
+     "file": "spanish/pictures/ducha.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La toalla – folded white towel (see-through)",
+     "file": "spanish/pictures/toalla.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El aire acondicionado – air con unit (see-through)",
+     "file": "spanish/pictures/aire-acondicionado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La piscina – hotel pool (see-through)",
+     "file": "spanish/pictures/piscina.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La tumbona – sun lounger (see-through)",
+     "file": "spanish/pictures/tumbona.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La maleta – wheeled suitcase (see-through)",
+     "file": "spanish/pictures/maleta.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El pasaporte – plain burgundy passport (see-through)",
+     "file": "spanish/pictures/pasaporte.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -5883,6 +5946,7 @@
   "originals/poco-times-money-sheet-chatgpt.webp",
   "originals/poco-getting-around-sheet-chatgpt.webp",
   "originals/poco-restaurant-sheet-chatgpt.webp",
-  "originals/poco-shops-market-sheet-chatgpt.webp"
+  "originals/poco-shops-market-sheet-chatgpt.webp",
+  "originals/poco-hotel-sheet-chatgpt.webp"
  ]
 }
