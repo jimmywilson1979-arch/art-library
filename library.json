@@ -3817,6 +3817,13 @@
      "prompt": "White game controller with a gold play button and a gold notification bell on its bottom-right, gold TBP lettering underneath; gold-and-white flat icon on a black rounded tile with a gold rim (first version without lettering kept in originals)",
      "made": "2026-11-30",
      "use": "App Launcher card icon and TBP app icon (256px, see-through corners)"
+    },
+    {
+     "name": "Poco a Poco – Pico the lovebird on dark with gold border (made from the ChatGPT Pico art)",
+     "file": "icons/app-launcher/poco-a-poco.webp",
+     "tool": "Claude (from ChatGPT art)",
+     "made": "2026-12-02",
+     "use": "App Launcher"
     }
    ]
   },
