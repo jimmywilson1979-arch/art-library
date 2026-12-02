@@ -5152,6 +5152,74 @@
      "use": "Boom Arena"
     }
    ]
+  },
+  {
+   "title": "Pico the lovebird – Poco a Poco mascot (ChatGPT, Dec 2026)",
+   "folder": "spanish/pico",
+   "items": [
+    {
+     "name": "Pico – front view (see-through background)",
+     "file": "spanish/pico/pico-front.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – three-quarter view (see-through)",
+     "file": "spanish/pico/pico-three-quarter.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – side view (see-through)",
+     "file": "spanish/pico/pico-side.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – back view (see-through)",
+     "file": "spanish/pico/pico-back.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    }
+   ]
+  },
+  {
+   "title": "Poco a Poco – early concepts (not used)",
+   "folder": "spanish/concepts",
+   "items": [
+    {
+     "name": "Chick in a straw hat – first mascot try, replaced by Pico the lovebird (front)",
+     "file": "spanish/concepts/chick-front.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco concept (not used)"
+    },
+    {
+     "name": "Chick in a straw hat (three-quarter)",
+     "file": "spanish/concepts/chick-three-quarter.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco concept (not used)"
+    },
+    {
+     "name": "Chick in a straw hat (side)",
+     "file": "spanish/concepts/chick-side.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco concept (not used)"
+    },
+    {
+     "name": "Chick in a straw hat (back)",
+     "file": "spanish/concepts/chick-back.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco concept (not used)"
+    }
+   ]
   }
  ],
  "originals": [
@@ -5256,6 +5324,8 @@
   "originals/robot-final-black-magnetic.png",
   "originals/robot-final-gunmetal-magnetic.png",
   "originals/robot-hero-gunmetal.png",
-  "originals/robot-hero-black.png"
+  "originals/robot-hero-black.png",
+  "originals/poco-pico-lovebird-sheet-chatgpt.webp",
+  "originals/poco-chick-concept-sheet-chatgpt.webp"
  ]
 }
