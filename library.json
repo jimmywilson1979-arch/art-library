@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – drinks, food, times, money, travel, restaurant, shops & hotel (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel & airport (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5734,6 +5734,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La tarjeta de embarque – boarding pass (see-through)",
+     "file": "spanish/pictures/tarjeta-embarque.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El equipaje de mano – cabin bag (see-through)",
+     "file": "spanish/pictures/equipaje-mano.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El asiento – plane seat by the window (see-through)",
+     "file": "spanish/pictures/asiento.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La puerta – departure gate (see-through)",
+     "file": "spanish/pictures/puerta-embarque.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El control de seguridad – security scanner and tray (see-through)",
+     "file": "spanish/pictures/control-seguridad.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El carné de conducir – driving licence (see-through)",
+     "file": "spanish/pictures/carne-conducir.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El móvil – smartphone (see-through)",
+     "file": "spanish/pictures/movil.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La recogida de equipajes – baggage carousel (see-through)",
+     "file": "spanish/pictures/recogida-equipajes.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La tarjeta de crédito – credit card (see-through)",
+     "file": "spanish/pictures/tarjeta-credito.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -5947,6 +6010,7 @@
   "originals/poco-getting-around-sheet-chatgpt.webp",
   "originals/poco-restaurant-sheet-chatgpt.webp",
   "originals/poco-shops-market-sheet-chatgpt.webp",
-  "originals/poco-hotel-sheet-chatgpt.webp"
+  "originals/poco-hotel-sheet-chatgpt.webp",
+  "originals/poco-airport-sheet-chatgpt.webp"
  ]
 }
