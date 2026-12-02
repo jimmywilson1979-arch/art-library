@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach, weather & small talk (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach, weather, small talk & health (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5923,6 +5923,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La farmacia – green pharmacy cross sign (see-through)",
+     "file": "spanish/pictures/farmacia.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las pastillas – blister pack of tablets (see-through)",
+     "file": "spanish/pictures/pastillas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Una tirita – sticking plasters (see-through)",
+     "file": "spanish/pictures/tirita.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Tengo fiebre – thermometer (see-through)",
+     "file": "spanish/pictures/fiebre.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Me he quemado con el sol – sunburnt shoulder and after-sun (see-through)",
+     "file": "spanish/pictures/quemado-sol.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Me duele la cabeza – man with a headache (see-through)",
+     "file": "spanish/pictures/dolor-cabeza.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El médico – friendly doctor (see-through)",
+     "file": "spanish/pictures/medico.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Una ambulancia – yellow and green ambulance (see-through)",
+     "file": "spanish/pictures/ambulancia.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La policía – blue and white police car (see-through)",
+     "file": "spanish/pictures/policia.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -6146,6 +6209,7 @@
   "originals/poco-hotel-sheet-chatgpt.webp",
   "originals/poco-airport-sheet-chatgpt.webp",
   "originals/poco-beach-weather-sheet-chatgpt.webp",
-  "originals/poco-small-talk-sheet-chatgpt.webp"
+  "originals/poco-small-talk-sheet-chatgpt.webp",
+  "originals/poco-help-health-sheet-chatgpt.webp"
  ]
 }
