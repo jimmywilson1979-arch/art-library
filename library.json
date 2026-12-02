@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach, weather, small talk & health (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – all 12 Poco a Poco units (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5986,6 +5986,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El millo – grilled corn on the cob (see-through)",
+     "file": "spanish/pictures/millo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las cholas – flowery flip-flops (see-through)",
+     "file": "spanish/pictures/cholas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las cotufas – tub of popcorn (see-through)",
+     "file": "spanish/pictures/cotufas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El teleférico – Teide cable car (see-through)",
+     "file": "spanish/pictures/teleferico.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El drago – ancient dragon tree (see-through)",
+     "file": "spanish/pictures/drago.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Los delfines – two leaping dolphins (see-through)",
+     "file": "spanish/pictures/delfines.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El carnaval – feather headdress and mask (see-through)",
+     "file": "spanish/pictures/carnaval.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Los fuegos artificiales – fireworks over a harbour (see-through)",
+     "file": "spanish/pictures/fuegos-artificiales.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El timple – small Canarian guitar (see-through)",
+     "file": "spanish/pictures/timple.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -6210,6 +6273,7 @@
   "originals/poco-airport-sheet-chatgpt.webp",
   "originals/poco-beach-weather-sheet-chatgpt.webp",
   "originals/poco-small-talk-sheet-chatgpt.webp",
-  "originals/poco-help-health-sheet-chatgpt.webp"
+  "originals/poco-help-health-sheet-chatgpt.webp",
+  "originals/poco-real-tenerife-sheet-chatgpt.webp"
  ]
 }
