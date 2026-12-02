@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – drinks, food, times, money, getting around & restaurant (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – drinks, food, times, money, getting around, restaurant & shops (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5608,6 +5608,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La tienda – corner shop with fruit crates (see-through)",
+     "file": "spanish/pictures/tienda.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El supermercado – shopping trolley (see-through)",
+     "file": "spanish/pictures/supermercado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La camiseta – folded blue T-shirt (see-through)",
+     "file": "spanish/pictures/camiseta.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Los plátanos – Canary bananas (see-through)",
+     "file": "spanish/pictures/platanos.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Los tomates – tomatoes on the vine (see-through)",
+     "file": "spanish/pictures/tomates.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las naranjas – oranges (see-through)",
+     "file": "spanish/pictures/naranjas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Los aguacates – avocados (see-through)",
+     "file": "spanish/pictures/aguacates.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El protector solar – sun cream bottle (see-through)",
+     "file": "spanish/pictures/protector-solar.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El recibo – till receipt (see-through)",
+     "file": "spanish/pictures/recibo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -5819,6 +5882,7 @@
   "originals/poco-food-sheet-chatgpt.webp",
   "originals/poco-times-money-sheet-chatgpt.webp",
   "originals/poco-getting-around-sheet-chatgpt.webp",
-  "originals/poco-restaurant-sheet-chatgpt.webp"
+  "originals/poco-restaurant-sheet-chatgpt.webp",
+  "originals/poco-shops-market-sheet-chatgpt.webp"
  ]
 }
