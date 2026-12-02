@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel & airport (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach & weather (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5797,6 +5797,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El bañador – swim shorts and swimsuit (see-through)",
+     "file": "spanish/pictures/banador.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las gafas de sol – sunglasses (see-through)",
+     "file": "spanish/pictures/gafas-de-sol.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La medusa – friendly jellyfish (see-through)",
+     "file": "spanish/pictures/medusa.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El socorrista – lifeguard chair with red flag (see-through)",
+     "file": "spanish/pictures/socorrista.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las olas – curling wave (see-through)",
+     "file": "spanish/pictures/olas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Hace viento – palm in strong wind (see-through)",
+     "file": "spanish/pictures/hace-viento.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Llueve – rain over the sea (see-through)",
+     "file": "spanish/pictures/llueve.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Está nublado – cloudy sky (see-through)",
+     "file": "spanish/pictures/nublado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La calima – hazy orange Saharan dust sky (see-through)",
+     "file": "spanish/pictures/calima.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -6011,6 +6074,7 @@
   "originals/poco-restaurant-sheet-chatgpt.webp",
   "originals/poco-shops-market-sheet-chatgpt.webp",
   "originals/poco-hotel-sheet-chatgpt.webp",
-  "originals/poco-airport-sheet-chatgpt.webp"
+  "originals/poco-airport-sheet-chatgpt.webp",
+  "originals/poco-beach-weather-sheet-chatgpt.webp"
  ]
 }
