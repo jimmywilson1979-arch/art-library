@@ -5289,6 +5289,291 @@
      "use": "Poco a Poco (Spanish app)"
     }
    ]
+  },
+  {
+   "title": "Spanish picture cards – drinks, food, times & money (ChatGPT, Dec 2026)",
+   "folder": "spanish/pictures",
+   "items": [
+    {
+     "name": "Café solo – espresso cup (see-through)",
+     "file": "spanish/pictures/cafe-solo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Café con leche – white coffee (see-through)",
+     "file": "spanish/pictures/cafe-con-leche.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Barraquito – Tenerife layered coffee (see-through)",
+     "file": "spanish/pictures/barraquito.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Cerveza – pint of beer (see-through)",
+     "file": "spanish/pictures/cerveza.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Caña – small draught beer (see-through)",
+     "file": "spanish/pictures/cana.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Agua con gas – sparkling water (see-through)",
+     "file": "spanish/pictures/agua-con-gas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Agua sin gas – still water (see-through)",
+     "file": "spanish/pictures/agua-sin-gas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Vino tinto – glass of red wine (see-through)",
+     "file": "spanish/pictures/vino-tinto.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Zumo de naranja – orange juice (see-through)",
+     "file": "spanish/pictures/zumo-de-naranja.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Tapa – plate of mixed tapas (see-through)",
+     "file": "spanish/pictures/tapa.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Bocadillo – ham baguette (see-through)",
+     "file": "spanish/pictures/bocadillo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Papas arrugadas with red and green mojo (see-through)",
+     "file": "spanish/pictures/papas-arrugadas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Queso – cheese wedge (see-through)",
+     "file": "spanish/pictures/queso.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Jamón – cured ham on a board (see-through)",
+     "file": "spanish/pictures/jamon.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Aceitunas – bowl of olives (see-through)",
+     "file": "spanish/pictures/aceitunas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pan – bread basket (see-through)",
+     "file": "spanish/pictures/pan.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La cuenta – the bill on a saucer (see-through)",
+     "file": "spanish/pictures/la-cuenta.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Paying by card (card machine) (see-through)",
+     "file": "spanish/pictures/pagar-con-tarjeta.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Buenos días – sunrise over the sea (see-through)",
+     "file": "spanish/pictures/buenos-dias.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Buenas tardes – afternoon sun and palms (see-through)",
+     "file": "spanish/pictures/buenas-tardes.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Buenas noches – moon over the sea (see-through)",
+     "file": "spanish/pictures/buenas-noches.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Monedas – euro coins (see-through)",
+     "file": "spanish/pictures/monedas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Billetes – euro notes (see-through)",
+     "file": "spanish/pictures/billetes.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Cartera – wallet (see-through)",
+     "file": "spanish/pictures/cartera.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Clock at one o'clock (see-through)",
+     "file": "spanish/pictures/la-una.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Clock at two o'clock (see-through)",
+     "file": "spanish/pictures/las-dos.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Shopping bag of groceries (see-through)",
+     "file": "spanish/pictures/bolsa-compra.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    }
+   ]
+  },
+  {
+   "title": "Tenerife scenes – Poco a Poco unit banners (ChatGPT, Dec 2026, 1536×1024)",
+   "folder": "spanish/scenes",
+   "items": [
+    {
+     "name": "Unit 1 ¡Hola! – sunny Tenerife plaza, two locals waving",
+     "file": "spanish/scenes/u01-hola-plaza.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 2 Numbers & money – fruit stall, stallholder giving change",
+     "file": "spanish/scenes/u02-market-stall.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 3 Café & bar – seafront café with a barraquito and a caña",
+     "file": "spanish/scenes/u03-seafront-cafe.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 4 Getting around – green guagua on a coast road",
+     "file": "spanish/scenes/u04-guagua-coast-road.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 5 Restaurant – grilled fish and papas arrugadas",
+     "file": "spanish/scenes/u05-canarian-restaurant.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 6 Shops & markets – indoor market cheese stall",
+     "file": "spanish/scenes/u06-indoor-market.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 7 Hotel – pool with palms and loungers",
+     "file": "spanish/scenes/u07-hotel-pool.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 8 Airport – island terminal, plane taking off",
+     "file": "spanish/scenes/u08-airport.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 9 Beach – black sand, striped parasols",
+     "file": "spanish/scenes/u09-black-sand-beach.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 10 Small talk – old local and visitor on a bench",
+     "file": "spanish/scenes/u10-small-talk-plaza.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 11 Help & health – pharmacy with green cross",
+     "file": "spanish/scenes/u11-pharmacy.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Unit 12 Real Tenerife – Teide above a village with fiesta bunting",
+     "file": "spanish/scenes/u12-teide-village.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    }
+   ]
   }
  ],
  "originals": [
@@ -5396,6 +5681,9 @@
   "originals/robot-hero-black.png",
   "originals/poco-pico-lovebird-sheet-chatgpt.webp",
   "originals/poco-chick-concept-sheet-chatgpt.webp",
-  "originals/poco-pico-poses-sheet-chatgpt.webp"
+  "originals/poco-pico-poses-sheet-chatgpt.webp",
+  "originals/poco-drinks-sheet-chatgpt.webp",
+  "originals/poco-food-sheet-chatgpt.webp",
+  "originals/poco-times-money-sheet-chatgpt.webp"
  ]
 }
