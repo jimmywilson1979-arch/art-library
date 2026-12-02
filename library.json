@@ -5220,6 +5220,75 @@
      "use": "Poco a Poco concept (not used)"
     }
    ]
+  },
+  {
+   "title": "Pico the lovebird – 9 poses (ChatGPT, Dec 2026)",
+   "folder": "spanish/pico/poses",
+   "items": [
+    {
+     "name": "Pico – waving hello (see-through)",
+     "file": "spanish/pico/poses/pico-wave.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – celebrating with confetti (see-through)",
+     "file": "spanish/pico/poses/pico-celebrate.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – thinking, wing on chin (see-through)",
+     "file": "spanish/pico/poses/pico-think.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – encouraging, wing on chest (see-through)",
+     "file": "spanish/pico/poses/pico-encourage.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – relaxing on a striped deckchair (see-through)",
+     "file": "spanish/pico/poses/pico-relax.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – holding a cup of coffee (see-through)",
+     "file": "spanish/pico/poses/pico-coffee.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – in sunglasses on a beach towel (see-through)",
+     "file": "spanish/pico/poses/pico-sunglasses.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – reading a map of Tenerife (see-through)",
+     "file": "spanish/pico/poses/pico-map.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Pico – holding a gold trophy (see-through)",
+     "file": "spanish/pico/poses/pico-trophy.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    }
+   ]
   }
  ],
  "originals": [
@@ -5326,6 +5395,7 @@
   "originals/robot-hero-gunmetal.png",
   "originals/robot-hero-black.png",
   "originals/poco-pico-lovebird-sheet-chatgpt.webp",
-  "originals/poco-chick-concept-sheet-chatgpt.webp"
+  "originals/poco-chick-concept-sheet-chatgpt.webp",
+  "originals/poco-pico-poses-sheet-chatgpt.webp"
  ]
 }

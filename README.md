@@ -35,7 +35,7 @@ Pictures made for my projects, kept in one place so any app can use them.
 | `pip/world4/` | Pip World 4 Junkyard Factory, made with Sprixen: rust-rat (run), spring hopper (hop), spark drone (hover), the Scrap King boss (walk, magnet, slam, overheat) and the sunset factory background, plus game-ready sheets |
 | `pip/world5/` | Pip World 5 Cloud Kingdom, made with Sprixen: storm-cloud bot, propeller bird, balloon bot, Queen Buzz boss (fly, dive, dizzy) and the cloud castle background, plus game-ready sheets |
 | `pip/bosses-hurt/` | Hurt (stomped) animations for all five Pip bosses – King Gloop, Captain Clank, Yeti-Bot, Scrap King, Queen Buzz – made with Sprixen, plus game-ready sheets. New Sprixen skies are in `pip/world/` (sunny) and `pip/world3/` (snowy) |
-| `spanish/pico/` | Pico the rosy-faced lovebird in a straw sun hat, mascot of the Poco a Poco Spanish app (ChatGPT, Dec 2026): front, three-quarter, side and back views with see-through backgrounds. The first try (a chick) is kept in `spanish/concepts/` |
+| `spanish/pico/` | Pico the rosy-faced lovebird in a straw sun hat, mascot of the Poco a Poco Spanish app (ChatGPT, Dec 2026): front, three-quarter, side and back views, and 9 poses in `spanish/pico/poses/` (wave, celebrate, think, encourage, relax, coffee, sunglasses, map, trophy), all with see-through backgrounds. The first try (a chick) is kept in `spanish/concepts/` |
 | `flags/` | every country's flag (271, incl. Wales, England, Scotland, EU, UN), square versions in `flags/square/`, names and capitals in `flags/flags.json` (flag-icons, MIT licence) |
 | `originals/` | the full-size Gemini sheets, exactly as made |
 | `library.json` | a list of every picture with its name and file, for apps to read |
