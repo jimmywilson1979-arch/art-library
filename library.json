@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – drinks, food, times, money & getting around (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – drinks, food, times, money, getting around & restaurant (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5545,6 +5545,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Una mesa – table for two with checked cloth (see-through)",
+     "file": "spanish/pictures/mesa.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La carta – leather menu cover (see-through)",
+     "file": "spanish/pictures/carta.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El pescado – grilled fish with lemon (see-through)",
+     "file": "spanish/pictures/pescado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El pollo – roast chicken leg (see-through)",
+     "file": "spanish/pictures/pollo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La ensalada – mixed salad (see-through)",
+     "file": "spanish/pictures/ensalada.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La sopa – vegetable soup (see-through)",
+     "file": "spanish/pictures/sopa.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Las patatas fritas – bowl of chips (see-through)",
+     "file": "spanish/pictures/patatas-fritas.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El helado – two scoops of ice cream (see-through)",
+     "file": "spanish/pictures/helado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El flan – crème caramel (see-through)",
+     "file": "spanish/pictures/flan.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -5755,6 +5818,7 @@
   "originals/poco-drinks-sheet-chatgpt.webp",
   "originals/poco-food-sheet-chatgpt.webp",
   "originals/poco-times-money-sheet-chatgpt.webp",
-  "originals/poco-getting-around-sheet-chatgpt.webp"
+  "originals/poco-getting-around-sheet-chatgpt.webp",
+  "originals/poco-restaurant-sheet-chatgpt.webp"
  ]
 }
