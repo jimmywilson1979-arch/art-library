@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – drinks, food, times & money (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – drinks, food, times, money & getting around (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5479,6 +5479,69 @@
     {
      "name": "Shopping bag of groceries (see-through)",
      "file": "spanish/pictures/bolsa-compra.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La guagua – green Tenerife bus (see-through)",
+     "file": "spanish/pictures/guagua.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La parada – bus stop shelter (see-through)",
+     "file": "spanish/pictures/parada.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Un billete – bus ticket (see-through)",
+     "file": "spanish/pictures/billete.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Un taxi – white taxi with green light (see-through)",
+     "file": "spanish/pictures/taxi.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El aeropuerto – plane taking off over the terminal (see-through)",
+     "file": "spanish/pictures/aeropuerto.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El coche – small red hire car (see-through)",
+     "file": "spanish/pictures/coche.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La gasolinera – petrol pump (see-through)",
+     "file": "spanish/pictures/gasolinera.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La playa – black sand beach with parasol (see-through)",
+     "file": "spanish/pictures/playa.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El hotel – white hotel with balconies and palm (see-through)",
+     "file": "spanish/pictures/hotel.webp",
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
@@ -5691,6 +5754,7 @@
   "originals/poco-pico-poses-sheet-chatgpt.webp",
   "originals/poco-drinks-sheet-chatgpt.webp",
   "originals/poco-food-sheet-chatgpt.webp",
-  "originals/poco-times-money-sheet-chatgpt.webp"
+  "originals/poco-times-money-sheet-chatgpt.webp",
+  "originals/poco-getting-around-sheet-chatgpt.webp"
  ]
 }
