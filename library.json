@@ -5291,7 +5291,7 @@
    ]
   },
   {
-   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach & weather (ChatGPT, Dec 2026)",
+   "title": "Spanish picture cards – everyday, travel, restaurant, shops, hotel, airport, beach, weather & small talk (ChatGPT, Dec 2026)",
    "folder": "spanish/pictures",
    "items": [
     {
@@ -5860,6 +5860,69 @@
      "tool": "ChatGPT (Plus)",
      "made": "2026-12-02",
      "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Mi familia – happy cartoon family of four (see-through)",
+     "file": "spanish/pictures/familia.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Mi hijo – smiling boy (see-through)",
+     "file": "spanish/pictures/hijo.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Mi hija – smiling girl with a bow (see-through)",
+     "file": "spanish/pictures/hija.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "El fútbol – football (see-through)",
+     "file": "spanish/pictures/futbol.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "La música – Spanish guitar and notes (see-through)",
+     "file": "spanish/pictures/musica.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Viajar – globe with a plane (see-through)",
+     "file": "spanish/pictures/viajar.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Estoy cansado – man yawning (see-through)",
+     "file": "spanish/pictures/cansado.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Estoy contento – man smiling, thumbs up (see-through)",
+     "file": "spanish/pictures/contento.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
+    },
+    {
+     "name": "Esta noche – plaza at night with live band (see-through)",
+     "file": "spanish/pictures/esta-noche.webp",
+     "tool": "ChatGPT (Plus)",
+     "made": "2026-12-02",
+     "use": "Poco a Poco (Spanish app)"
     }
    ]
   },
@@ -6075,6 +6138,7 @@
   "originals/poco-shops-market-sheet-chatgpt.webp",
   "originals/poco-hotel-sheet-chatgpt.webp",
   "originals/poco-airport-sheet-chatgpt.webp",
-  "originals/poco-beach-weather-sheet-chatgpt.webp"
+  "originals/poco-beach-weather-sheet-chatgpt.webp",
+  "originals/poco-small-talk-sheet-chatgpt.webp"
  ]
 }
