@@ -3824,6 +3824,14 @@
      "tool": "Claude (from ChatGPT art)",
      "made": "2026-12-02",
      "use": "App Launcher"
+    },
+    {
+     "name": "App icon: Uncorked (wine tasting game)",
+     "file": "icons/app-launcher/uncorked.webp",
+     "tool": "Claude (drawn as SVG)",
+     "prompt": "Bagged wine bottle with a numbered '?' tag next to a glass of red, flat style on a black rounded tile with a gold rim to match the launcher icons (1024px version: icons/app-launcher/uncorked-1024.webp)",
+     "made": "2026-12-03",
+     "use": "App Launcher card icon for Uncorked (256px, see-through corners)"
     }
    ]
   },
