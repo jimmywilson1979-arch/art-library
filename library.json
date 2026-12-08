@@ -4152,6 +4152,22 @@
           "prompt": "Black rounded-square tile, thin gold (#F2C14E) border, one bold flat white-and-gold symbol, no text: a white spanner crossed with a gold screwdriver over a small gear",
           "made": "2026-12-07",
           "use": "Full-size original (1024px)"
+        },
+        {
+          "name": "App icon: retouch room",
+          "file": "icons/app-launcher/retouch-room.webp",
+          "tool": "ChatGPT",
+          "prompt": "Square app icon matching James Photo Lab: rounded black tile, thin gold border, flat gold symbol, no text: a small paintbrush crossing a camera lens circle with a sparkle",
+          "made": "2026-12-08",
+          "use": "App Launcher card icon (256px, see-through corners)"
+        },
+        {
+          "name": "App icon: retouch room (full size)",
+          "file": "icons/app-launcher/retouch-room-1024.webp",
+          "tool": "ChatGPT",
+          "prompt": "Square app icon matching James Photo Lab: rounded black tile, thin gold border, flat gold symbol, no text: a small paintbrush crossing a camera lens circle with a sparkle",
+          "made": "2026-12-08",
+          "use": "Full-size original (1024px)"
         }
       ]
     },
